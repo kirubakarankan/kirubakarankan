@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # I build cloud platforms that recover when things break
 
 I'm a senior infrastructure and platform engineer in the Netherlands. I work on production AWS at Elsevier: Kubernetes, Terraform, networking and databases. I'm also on the on-call rotation, so I live with what I build.
