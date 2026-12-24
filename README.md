@@ -15,9 +15,11 @@ In my own time I build AI agents for operations work. They can suggest anything.
 | [sre-hybrid-rag](https://github.com/kirubakarankan/sre-hybrid-rag) | Finds the right runbook when you describe the problem in your own words | In the top five for 77% of questions, up from 50% with keywords |
 | [llm-semantic-cache](https://github.com/kirubakarankan/llm-semantic-cache) | Recognizes a repeated question and skips the model | Half the model calls saved, with 3% wrong matches |
 | [safe-text-to-sql](https://github.com/kirubakarankan/safe-text-to-sql) | Turns plain English into SQL and checks it before it runs | All 46 attack queries in the test suite blocked |
+| [evals-from-traces](https://github.com/kirubakarankan/evals-from-traces) | Turns the on-call agent's own traces into regression tests | Caught the three questions that one old tool description broke |
+| [lora-alert-triage](https://github.com/kirubakarankan/lora-alert-triage) | A small model I fine-tuned to sort alerts by severity and area | Both right on 85 of 152 new alerts, up from 65. On severity it only ties with keyword rules |
 | [homelab](https://github.com/kirubakarankan/homelab) | A voice assistant that runs without a cloud service | Everything on one Raspberry Pi 5 |
 
-The search, the cache and the SQL guard are all parts of the on-call agent. All six are personal projects, tested on my own machine and in GitHub Actions. If you want to know how I measured the four AI ones and where they fall short, it's in their READMEs.
+The search, the cache and the SQL guard are all parts of the on-call agent. The regression tests check it, and the triage model can sit in front of it to decide which alerts it sees. All eight are personal projects, tested on my own machine and in GitHub Actions. If you want to know how I measured the six AI ones and where they fall short, it's in their READMEs.
 
 ## Tools I work with
 
