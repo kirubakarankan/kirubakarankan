@@ -1,6 +1,6 @@
 # I build cloud platforms that recover when things break
 
-I'm a senior infrastructure and platform engineer in the Netherlands. These days I work on production AWS at Elsevier in Amsterdam, which means Kubernetes, Terraform, networking, databases and a place on the on-call rotation. I live with what I build.
+I'm a senior infrastructure and platform engineer in the Netherlands. These days I work on production AWS at Elsevier in Amsterdam: Kubernetes, Terraform, networking and databases. I'm on call too, so I live with what I build.
 
 In my own time I build AI agents for operations work. They can suggest anything. But ordinary code decides what may run, and nothing changes until a person says yes.
 
