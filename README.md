@@ -1,8 +1,8 @@
 # I build cloud platforms that recover when things break
 
-I'm a senior infrastructure and platform engineer in the Netherlands. I work on production AWS at Elsevier: Kubernetes, Terraform, networking and databases. I'm also on the on-call rotation, so I live with what I build.
+I'm a senior infrastructure and platform engineer in the Netherlands. These days I work on production AWS at Elsevier in Amsterdam, which means Kubernetes, Terraform, networking, databases and a place on the on-call rotation. I live with what I build.
 
-In my own time I build AI agents for operations work. The model can suggest anything, but ordinary code decides what may run, and a person approves every change.
+In my own time I build AI agents for operations work. They can suggest anything. But ordinary code decides what may run, and nothing changes until a person says yes.
 
 **[See my portfolio](https://kirubakarankan.github.io)** or **[message me on LinkedIn](https://www.linkedin.com/in/kirubakaran-kannan)**.
 
@@ -17,7 +17,7 @@ In my own time I build AI agents for operations work. The model can suggest anyt
 | [safe-text-to-sql](https://github.com/kirubakarankan/safe-text-to-sql) | Turns plain English into SQL and checks it before it runs | All 46 attack queries in the test suite blocked |
 | [homelab](https://github.com/kirubakarankan/homelab) | A voice assistant that runs without a cloud service | Everything on one Raspberry Pi 5 |
 
-The search, the cache and the SQL guard are all parts of the on-call agent. These are personal projects, tested on my own machine and in GitHub Actions. The four AI projects explain in their READMEs how I measured them and where they fall short.
+The search, the cache and the SQL guard are all parts of the on-call agent. All six are personal projects, tested on my own machine and in GitHub Actions. If you want to know how I measured the four AI ones and where they fall short, it's in their READMEs.
 
 ## Tools I work with
 
